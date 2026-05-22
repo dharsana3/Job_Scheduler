@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+app:
+  scheduler:
+    workers: 4
+    queueCapacity: 1000
+  retry:
+    baseDelayMs: 200
+    multiplier: 2.0
+    maxDelayMs: 5000
+
+spring:
+  jackson:
+    serialization:
+      indent_output: true
